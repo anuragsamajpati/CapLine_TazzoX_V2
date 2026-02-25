@@ -1,0 +1,5 @@
+Dieser deutsche Satz wird für einen mehrsprachigen Sprachdatensatz verwendet.
+Wir wandeln diesen deutschen Text mit Text-zu-Sprache in Audio um.
+Diese Aufnahme kann zum Trainieren oder Testen von Spracherkennungsmodellen verwendet werden.
+Verschiedene deutsche Sätze erhöhen die Vielfalt im Datensatz.
+Hier ist ein weiteres deutsches Beispielsatz mit einer etwas anderen Struktur.

@@ -1,0 +1,5 @@
+This is an English sentence for the multilingual speech dataset.
+We are generating synthetic English speech using text to speech.
+This recording can be used to train or test speech recognition models.
+Different sentences help create variety in the English audio dataset.
+Here is another English example sentence with a slightly different structure.

@@ -1,0 +1,5 @@
+Cette phrase en français est utilisée pour un jeu de données vocal multilingue.
+Nous convertissons ce texte français en audio à l'aide de la synthèse vocale.
+Cet enregistrement peut être utilisé pour entraîner ou tester des modèles de reconnaissance vocale.
+Différentes phrases françaises ajoutent de la variété au jeu de données.
+Voici une autre phrase d'exemple en français avec une structure légèrement différente.

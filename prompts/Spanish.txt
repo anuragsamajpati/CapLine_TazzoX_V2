@@ -1,0 +1,5 @@
+Esta frase en español se utiliza para un conjunto de datos de voz multilingüe.
+Estamos convirtiendo este texto en español en audio mediante texto a voz.
+Esta grabación puede usarse para entrenar o evaluar modelos de reconocimiento de voz.
+Diferentes frases en español ayudan a aumentar la variedad del conjunto de datos.
+Aquí hay otra oración de ejemplo en español con una estructura ligeramente distinta.

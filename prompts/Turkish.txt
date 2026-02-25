@@ -1,0 +1,5 @@
+Bu Türkçe cümle çok dilli bir konuşma veri seti için kullanılmaktadır.
+Bu Türkçe metni metinden konuşmaya yöntemiyle sese dönüştürüyoruz.
+Bu kayıt, konuşma tanıma modellerini eğitmek veya test etmek için kullanılabilir.
+Farklı Türkçe cümleler veri setindeki çeşitliliği artırmaya yardımcı olur.
+Biraz farklı yapıya sahip başka bir Türkçe örnek cümle burada yer alıyor.
